@@ -1,0 +1,32 @@
+# Core LangChain packages for building LLM applications
+langchain
+langchain-core
+langchain-community
+
+# LangGraph for building stateful, multi-actor applications
+langgraph
+
+# LLM provider integrations
+langchain-openai        # OpenAI API integration
+langchain-google-genai  # Google Generative AI integration
+langchain-groq          # Groq API integration
+langchain-mistralai     # Mistral AI integration
+langchain_chroma         # Chroma vector database integration
+
+# Environment variable management
+python-dotenv
+
+# Vector database and embeddings
+faiss-cpu               # Facebook AI Similarity Search (CPU version)
+langchain_huggingface   # Hugging Face embeddings integration
+
+# Tokenization and API utilities
+tiktoken               # OpenAI's tokenizer
+
+# Web framework and HTTP
+fastapi                # Modern web framework for APIs
+uvicorn                # ASGI web server
+requests               # HTTP library for making requests
+
+# 
+sentence-transformers      # Pre-trained models for generating embeddings
